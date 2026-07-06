@@ -1,0 +1,6 @@
+{
+  "name": "Kiddo Tracker",
+  "description": "A fun and engaging daily tracker for kids to manage their homework, chores, and reminders with a rewarding star system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
